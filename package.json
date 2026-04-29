@@ -1,0 +1,33 @@
+{
+  "name": "vpipe-pipeline",
+  "version": "1.0.0",
+  "description": "VPipe AI视频管线——从剧本到分镜首尾帧的完整自动化流程。多Agent剧本分析、锚点生成、分镜迭代+Qwen导演审查。",
+  "main": "index.js",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "ai-video",
+    "pipeline",
+    "short-drama",
+    "storyboard",
+    "qwen",
+    "gpt-image",
+    "veo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "files": [
+    ".claude/skills/vpipe-pipeline/SKILL.md",
+    "vpipe/",
+    "docs/VPipe项目全流程总结-20260430.md"
+  ],
+  "claude": {
+    "skills": [
+      ".claude/skills/vpipe-pipeline/SKILL.md"
+    ]
+  }
+}
